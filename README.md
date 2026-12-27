@@ -14,14 +14,12 @@ An AI-powered **Applicant Tracking System (ATS) Resume Scorer** that evaluates h
 
 ## 🌐 Live Deployment
 
-> _Live Railway URLs will be updated here once deployment finishes._
-
 | Service | URL |
 |---|---|
-| **Frontend (Streamlit App)** | _Pending Railway deploy_ |
-| **Backend (FastAPI)** | _Pending Railway deploy_ |
-| **Interactive API Docs (Swagger)** | _Pending Railway deploy_ (`/docs`) |
-| **Health Check** | _Pending Railway deploy_ (`/api/v1/health`) |
+| **Frontend (Streamlit App)** | [https://frontend-production-5574e53b.up.railway.app](https://frontend-production-5574e53b.up.railway.app) |
+| **Backend (FastAPI)** | [https://backend-production-483a36aa.up.railway.app](https://backend-production-483a36aa.up.railway.app) |
+| **Interactive API Docs (Swagger)** | [https://backend-production-483a36aa.up.railway.app/docs](https://backend-production-483a36aa.up.railway.app/docs) |
+| **Health Check** | [https://backend-production-483a36aa.up.railway.app/api/v1/health](https://backend-production-483a36aa.up.railway.app/api/v1/health) |
 
 ---
 
