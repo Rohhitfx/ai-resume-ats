@@ -1,0 +1,55 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+frontend/.streamlit/secrets.toml
+
+# Datasets & local outputs
+*.csv
+*.xlsx
+*.parquet
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# ML models & cached weights
+*.safetensors
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.bin
+*.onnx
+ml model/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Deployment CLI local state
+.railway/
