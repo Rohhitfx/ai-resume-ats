@@ -332,9 +332,9 @@ def analyze_issues(
                 action_items=contact_action_items,
                 example_improvement=(
                     "Add at top:\n"
-                    "John Doe\n"
-                    "john.doe@email.com | +91-9876543210\n"
-                    "linkedin.com/in/johndoe | github.com/johndoe"
+                    "Rohit Kailas Lande\n"
+                    "rohhitlandefx@gmail.com | +91-XXXXXXXXXX\n"
+                    "linkedin.com/in/rohit-lande-46b979456 | github.com/Rohhitfx"
                 ),
             ))
 

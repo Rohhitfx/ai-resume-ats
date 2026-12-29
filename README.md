@@ -6,7 +6,6 @@
 [![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20DB-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
 [![Groq](https://img.shields.io/badge/Groq-Llama%203.3%2070B-F55036)](https://console.groq.com/)
 [![Railway](https://img.shields.io/badge/Deployed%20on-Railway-0B0D0E?logo=railway&logoColor=white)](https://railway.app/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 An AI-powered **Applicant Tracking System (ATS) Resume Scorer** that evaluates how well a resume passes automated screening and matches a target job description. Built with **FastAPI**, **Streamlit**, **spaCy**, **Sentence Transformers**, **Groq LLM (Llama 3.3 70B)**, and **Supabase** — featuring semantic skill validation, detailed category breakdowns, actionable improvement checklists, history tracking, and downloadable 4-part PDF reports.
 
@@ -156,7 +155,6 @@ ai-resume-ats/
 ├── .env.example                    # Environment variable template
 ├── .dockerignore
 ├── .gitignore
-├── LICENSE                         # MIT License
 └── README.md
 ```
 
@@ -266,9 +264,3 @@ This repo is configured for two independent Docker-based services on Railway:
 **Rohit Kailas Lande**
 - GitHub: [@Rohhitfx](https://github.com/Rohhitfx)
 - Email: [rohhitlandefx@gmail.com](mailto:rohhitlandefx@gmail.com)
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](./LICENSE).
