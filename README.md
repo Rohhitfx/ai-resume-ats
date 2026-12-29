@@ -230,8 +230,8 @@ streamlit run frontend/streamlit_app.py
 | `ALLOWED_ORIGINS` | Backend | Yes (prod) | `http://localhost:8501,http://127.0.0.1:8501` | Comma-separated CORS origins allowed by FastAPI |
 | `SENTENCE_TRANSFORMER_MODEL` | Backend | No | `all-MiniLM-L6-v2` | Hugging Face SentenceTransformer model name |
 | `SUPABASE_URL` | Both | Yes | — | Supabase project URL (`https://<ref>.supabase.co`) |
-| `SUPABASE_KEY` | Backend | Yes | — | Supabase `service_role` key for server-side history CRUD |
-| `SUPABASE_ANON_KEY` | Frontend | Yes | — | Supabase public `anon` key for client auth |
+| `SUPABASE_ANON_KEY` | Both | Yes | — | Supabase public `anon` key (used by frontend auth and backend PostgREST with user JWT + RLS) |
+| `SUPABASE_KEY` | Backend | Optional | — | Optional Supabase `service_role` key (if omitted, backend forwards the user's JWT with `SUPABASE_ANON_KEY` so RLS is enforced) |
 | `SUPABASE_JWT_SECRET` | Backend | Optional | — | Needed only if your project uses HS256 JWTs (ES256/RS256 use JWKS automatically) |
 | `GROQ_API_KEY` | Backend | Yes | — | Groq API key for structured resume & JD parsing |
 | `BACKEND_URL` | Frontend | Yes (prod) | `http://localhost:8000` | Public base URL of the FastAPI backend service |
@@ -246,7 +246,7 @@ This repo is configured for two independent Docker-based services on Railway:
 1. **Backend service (`backend`)**
    - Dockerfile path: `Dockerfile.backend`
    - Healthcheck path: `/api/v1/health`
-   - Required variables: `ALLOWED_ORIGINS`, `SUPABASE_URL`, `SUPABASE_KEY`, `GROQ_API_KEY` (and `SUPABASE_JWT_SECRET` if using HS256)
+   - Required variables: `ALLOWED_ORIGINS`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `GROQ_API_KEY` (optional: `SUPABASE_KEY` for `service_role`, `SUPABASE_JWT_SECRET` for HS256)
 2. **Frontend service (`frontend`)**
    - Dockerfile path: `Dockerfile.frontend`
    - Healthcheck path: `/_stcore/health`

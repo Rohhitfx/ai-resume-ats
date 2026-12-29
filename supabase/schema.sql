@@ -17,14 +17,20 @@ create index if not exists idx_analyses_user_created
 
 alter table public.analyses enable row level security;
 
+drop policy if exists "Users can view own analyses" on public.analyses;
 create policy "Users can view own analyses"
   on public.analyses for select
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
+drop policy if exists "Users can insert own analyses" on public.analyses;
 create policy "Users can insert own analyses"
   on public.analyses for insert
-  with check (auth.uid() = user_id);
+  to authenticated
+  with check ((select auth.uid()) = user_id);
 
+drop policy if exists "Users can delete own analyses" on public.analyses;
 create policy "Users can delete own analyses"
   on public.analyses for delete
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);

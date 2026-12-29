@@ -106,3 +106,10 @@ def get_current_user(
             detail='Token missing subject claim',
         )
     return user_id
+
+
+def get_access_token(
+    creds: HTTPAuthorizationCredentials | None = Depends(_bearer_scheme),
+) -> str:
+    """Return the raw Bearer JWT (used to forward user identity to Supabase RLS)."""
+    return creds.credentials if creds and creds.credentials else ''
